@@ -13,6 +13,9 @@
     .card { background:var(--card); border-radius:12px; padding:20px; margin:16px 0; box-shadow:0 1px 3px rgba(0,0,0,.08); }
     button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:10px 16px; font-size:1rem; cursor:pointer; }
     .muted { color:var(--muted); }
+    .entry { border-top:1px solid #e5e5e5; padding:12px 0; }
+    .entry h3 { margin:0 0 4px; font-size:1.05rem; }
+    input, textarea { width:100%; box-sizing:border-box; padding:8px; font:inherit; border:1px solid #ccc; border-radius:6px; }
     .brand { color:var(--accent); text-decoration:none; }
     nav { margin-left:auto; display:flex; align-items:center; gap:12px; font-size:1rem; font-weight:400; }
     nav form { margin:0; }
@@ -24,6 +27,7 @@
     <a href="{% url 'core:home' %}" class="brand">👣 Footprint</a>
     <nav>
       {% if user.is_authenticated %}
+        <a href="{% url 'logbook:my_log' %}">My log</a>
         <span>Hi, {{ user.username }}</span>
         <form method="post" action="{% url 'accounts:logout' %}">
           {% csrf_token %}
