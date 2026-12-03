@@ -46,6 +46,7 @@ INSTALLED_APPS = [
     # Footprint apps
     "core",
     "accounts",
+    "logbook",
 ]
 
 MIDDLEWARE = [
@@ -145,6 +146,7 @@ STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # Sign up / log in
+AUTH_USER_MODEL = "accounts.User"
 LOGIN_URL = "accounts:login"
 LOGIN_REDIRECT_URL = "core:home"
 LOGOUT_REDIRECT_URL = "core:home"

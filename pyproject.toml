@@ -12,4 +12,4 @@ extend-exclude = ["*/migrations/*"]
 select = ["E", "F", "I", "B", "UP", "DJ"]
 
 [tool.bandit]
-exclude_dirs = ["./core/tests", "./accounts/tests.py", "./.venv"]
+exclude_dirs = ["./core/tests", "./accounts/tests.py", "./logbook/tests.py", "./.venv"]
