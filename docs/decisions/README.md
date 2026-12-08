@@ -1,6 +1,6 @@
 # Decision records
 
-A short record of each big decision on Footprint: what I decided, what else I looked at, and why. I write a new one when I make a decision, and I don't rewrite old ones. If a decision changes, I add a new record that replaces the old one.
+A brief record of each major decision on Footprint: what I decided, what else I considered and why. I write a new one up when I make a decision and I don't go back and edit the old ones. If a decision changes, I simply add a new record to replace the old one.
 
 | No. | Decision | Date | Status |
 |---|---|---|---|
@@ -10,3 +10,4 @@ A short record of each big decision on Footprint: what I decided, what else I lo
 | 004 | [Use a custom user model from the start](004-custom-user-model.md) | Dec 2026 | Accepted |
 | 005 | [Follow a security plan based on my Secure App module](005-security-plan.md) | Dec 2026 | Accepted |
 | 006 | [Study timer is a Could-have, no calendar](006-study-timer.md) | Dec 2026 | Accepted |
+| 007 | [Keep the Django ORM instead of switching to SQLAlchemy](007-sqlalchemy.md) | Dec 2026 | Accepted |
